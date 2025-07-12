@@ -1,0 +1,94 @@
+PERPLEXITY SMALL TOOL TEST RESULTS
+============================================================
+Timestamp: 2025-07-12T16:15:37.001802
+Test Type: small
+Query: What is Python programming language?
+============================================================
+
+RAW API RESPONSE:
+------------------------------
+{
+  "id": "86d132a6-9787-49cd-be5e-d50f0e893262",
+  "model": "sonar-pro",
+  "created": 1752317136,
+  "usage": {
+    "prompt_tokens": 6,
+    "completion_tokens": 369,
+    "total_tokens": 375,
+    "search_context_size": "low"
+  },
+  "citations": [
+    "https://www.teradata.com/glossary/what-is-python",
+    "https://www.python.org/doc/essays/blurb/",
+    "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "https://www.geeksforgeeks.org/python/what-is-python/",
+    "https://aws.amazon.com/what-is/python/"
+  ],
+  "search_results": [
+    {
+      "title": "What is Python?",
+      "url": "https://www.teradata.com/glossary/what-is-python",
+      "date": "2023-10-12",
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "What is Python? Executive Summary",
+      "url": "https://www.python.org/doc/essays/blurb/",
+      "date": null,
+      "last_updated": "2025-06-16"
+    },
+    {
+      "title": "Python (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "date": "2001-10-29",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "What is Python? Its Uses and Applications",
+      "url": "https://www.geeksforgeeks.org/python/what-is-python/",
+      "date": "2025-06-25",
+      "last_updated": "2025-07-11"
+    },
+    {
+      "title": "What is Python? - Python Language Explained",
+      "url": "https://aws.amazon.com/what-is/python/",
+      "date": "2025-06-11",
+      "last_updated": "2025-06-16"
+    }
+  ],
+  "object": "chat.completion",
+  "choices": [
+    {
+      "index": 0,
+      "finish_reason": "stop",
+      "message": {
+        "role": "assistant",
+        "content": "**Python** is an **interpreted**, **object-oriented**, and **high-level programming language** developed by **Guido van Rossum** and first released in 1991[1][3][4]. Its design philosophy emphasizes **readability** and ease of use, employing clear and concise syntax that is often described as being close to the English language[1][3][5]. One of Python's defining features is its use of significant indentation, which enforces a clean visual structure in code[3].\n\nKey characteristics of Python include:\n\n- **Dynamic semantics**: Python supports dynamic typing and binding, meaning variable types are determined at runtime, making development flexible and efficient[1][2].\n- **Multi-paradigm support**: Python allows for procedural, object-oriented, and functional programming styles[3].\n- **Comprehensive standard library**: Often referred to as “batteries included,” Python comes with an extensive set of modules and packages for diverse tasks, from data processing to internet protocols[3][5].\n- **Platform independence**: Python runs on all major operating systems and is free to download and use[5].\n- **Large, active community**: Its open-source nature has led to a vast ecosystem of libraries and frameworks, supported by a global developer community[1][4].\n\n**Typical uses for Python** include:\n\n- **Web development**\n- **Software development**\n- **Data science and machine learning**\n- **Automation and scripting**\n- **Education and rapid prototyping**\n- **Big data processing**\n- **Game development**[1][4][5]\n\nPython is widely considered one of the most accessible programming languages for beginners due to its straightforward syntax and is extensively used by professionals across a range of sectors, sustaining its status as one of the most popular programming languages in the world[3][4][5]."
+      },
+      "delta": {
+        "role": "assistant",
+        "content": ""
+      }
+    }
+  ]
+}
+
+FORMATTED RESPONSE:
+------------------------------
+{
+  "content": "**Python** is an **interpreted**, **object-oriented**, and **high-level programming language** developed by **Guido van Rossum** and first released in 1991[1][3][4]. Its design philosophy emphasizes **readability** and ease of use, employing clear and concise syntax that is often described as being close to the English language[1][3][5]. One of Python's defining features is its use of significant indentation, which enforces a clean visual structure in code[3].\n\nKey characteristics of Python include:\n\n- **Dynamic semantics**: Python supports dynamic typing and binding, meaning variable types are determined at runtime, making development flexible and efficient[1][2].\n- **Multi-paradigm support**: Python allows for procedural, object-oriented, and functional programming styles[3].\n- **Comprehensive standard library**: Often referred to as “batteries included,” Python comes with an extensive set of modules and packages for diverse tasks, from data processing to internet protocols[3][5].\n- **Platform independence**: Python runs on all major operating systems and is free to download and use[5].\n- **Large, active community**: Its open-source nature has led to a vast ecosystem of libraries and frameworks, supported by a global developer community[1][4].\n\n**Typical uses for Python** include:\n\n- **Web development**\n- **Software development**\n- **Data science and machine learning**\n- **Automation and scripting**\n- **Education and rapid prototyping**\n- **Big data processing**\n- **Game development**[1][4][5]\n\nPython is widely considered one of the most accessible programming languages for beginners due to its straightforward syntax and is extensively used by professionals across a range of sectors, sustaining its status as one of the most popular programming languages in the world[3][4][5].",
+  "citations": [
+    "https://www.teradata.com/glossary/what-is-python",
+    "https://www.python.org/doc/essays/blurb/",
+    "https://en.wikipedia.org/wiki/Python_(programming_language)",
+    "https://www.geeksforgeeks.org/python/what-is-python/",
+    "https://aws.amazon.com/what-is/python/"
+  ]
+}
+
+ANALYSIS:
+------------------------------
+Content length: 1808 characters
+Citations count: 5
+Model used: sonar-pro
+Total tokens: 375
