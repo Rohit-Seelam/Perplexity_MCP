@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that integrates Perplexity AI's search-enhanced language models with Claude Desktop, providing three tools with progressive complexity for different use cases.
 
+<a href="https://glama.ai/mcp/servers/@Rohit-Seelam/Perplexity_MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Rohit-Seelam/Perplexity_MCP/badge" alt="Perplexity Server MCP server" />
+</a>
+
 ## Features
 
 🔍 **Three Complexity Levels**
